@@ -1,5 +1,5 @@
 ---
-title: React
+title: Gl Anomaly Detection
 emoji: 🐠
 colorFrom: indigo
 colorTo: red
@@ -7,6 +7,8 @@ sdk: static
 pinned: false
 app_build_command: npm run build
 app_file: build/index.html
+license: cc-by-4.0
+short_description: ML-powered General Ledger anomaly detection system combining
 ---
 
 # Getting Started with Create React App
