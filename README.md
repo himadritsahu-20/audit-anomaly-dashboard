@@ -1,3 +1,15 @@
+---
+title: GL Anomaly Detection
+emoji: 📊
+colorFrom: indigo
+colorTo: purple
+sdk: static
+app_build_command: npm ci && npm run build
+app_file: dist/index.html
+pinned: false
+license: cc-by-4.0
+---
+
 # Machine Learning-Based General Ledger Journal Entry Anomaly Detection System
 
 An intelligent audit analytics system that combines **Unsupervised Machine Learning, Statistical Analysis, and Rule-Based Detection** to identify potentially anomalous General Ledger (GL) journal entries, calculate risk scores, and generate an explainable, prioritized audit exception queue.
